@@ -1,64 +1,155 @@
-# NusantaraXR (AR & VR Wisata)
+<p align="center">
+  <img src="docs/banner.svg" alt="NusantaraXR" width="100%">
+</p>
 
-> 📘 **Baru pertama kali membuka proyek ini?** Baca [Panduan Alur Sistem](docs/ALUR-SISTEM.md) untuk memahami arsitektur, peran pengguna, alur kerja, dan struktur database lewat diagram.
+<p align="center">
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-8.3%2B-777BB4?style=for-the-badge&logo=php&logoColor=white">
+  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-13-FF2D20?style=for-the-badge&logo=laravel&logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
+  <img alt="A-Frame" src="https://img.shields.io/badge/A--Frame-VR-EF2D5E?style=for-the-badge&logo=aframe&logoColor=white">
+  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-3D-000000?style=for-the-badge&logo=threedotjs&logoColor=white">
+  <img alt="Gemini" src="https://img.shields.io/badge/Gemini-AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white">
+  <img alt="Studi Kasus" src="https://img.shields.io/badge/Studi%20Kasus-BUKU%20SIM-0F766E?style=for-the-badge&logo=bookstack&logoColor=white">
+</p>
+
+<p align="center">
+  <b>Portal promosi destinasi wisata Indonesia berbasis Augmented Reality & Virtual Reality, lengkap dengan pemesanan e-tiket QR dan chatbot AI.</b>
+</p>
+
+<p align="center">
+  <a href="docs/ALUR-SISTEM.md">📘 Panduan Alur Sistem</a> ·
+  <a href="#-fitur-utama">✨ Fitur</a> ·
+  <a href="#️-tampilan-aplikasi">🖼️ Tampilan</a> ·
+  <a href="#-menjalankan-secara-lokal">🚀 Instalasi</a> ·
+  <a href="#-sitasi">📚 Sitasi</a>
+</p>
 
 ---
 
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+## 📖 Tentang
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**NusantaraXR** mengajak calon wisatawan *merasakan* destinasi sebelum berkunjung. Pengunjung bisa menjelajah panorama **VR 360°** dengan hotspot informasi, melihat **model 3D (AR)**, membaca brosur digital, lalu **memesan tiket** yang langsung terbit sebagai **QR code**. Petugas loket memindai QR untuk verifikasi, sedangkan pengelola memantau analitik pemasaran dan topik pertanyaan chatbot.
 
-## About Laravel
+> [!TIP]
+> **Baru belajar?** Mulailah dari [**Panduan Alur Sistem**](docs/ALUR-SISTEM.md). Panduan ini menjelaskan arsitektur, peran pengguna, alur proses, dan struktur database lewat diagram yang mudah diikuti.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## ✨ Fitur Utama
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- **Tur VR 360°**: panorama interaktif dengan hotspot info, sejarah, tiket, dan foto
+- **Pratinjau AR / 3D**: model `.glb` destinasi yang bisa diputar dan diperbesar
+- **Booking & e-tiket QR**: pemesanan, konfirmasi pembayaran, lalu tiket QR siap dipindai
+- **Verifikasi di loket**: petugas memindai QR langsung dari kamera perangkat
+- **Chatbot AI**: menjawab pertanyaan pengunjung dengan Google Gemini, dengan cadangan jawaban lokal
+- **Analitik pemasaran**: booking per sumber pengalaman (portal/VR/AR), ulasan, dan topik chatbot
+- **Dwibahasa**: antarmuka Indonesia dan Inggris
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## 👥 Peran Pengguna
 
-## Learning Laravel
+| Peran | Yang bisa dilakukan |
+|---|---|
+| Tamu / `visitor` | Menjelajah destinasi, VR, AR, memesan tiket, menulis ulasan, melihat *Tiket Saya* |
+| `ticket_officer` | Memverifikasi tiket lewat scan QR dan mengubah status booking |
+| `destination_manager` | Mengedit destinasi dan hotspot VR, melihat analitik |
+| `super_admin` | Semua akses, menambah/menghapus destinasi, mengatur peran pengguna |
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 🖼️ Tampilan Aplikasi
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+<table>
+<tr><td width="50%" align="center"><img src="docs/SC%20AR%26VR/01_guest_beranda.png" alt="Beranda portal"><br><sub><b>Beranda portal</b></sub></td><td width="50%" align="center"><img src="docs/SC%20AR%26VR/04_guest_vr_360.png" alt="Tur VR 360°"><br><sub><b>Tur VR 360°</b></sub></td></tr>
+<tr><td width="50%" align="center"><img src="docs/SC%20AR%26VR/05_guest_ar_3d_model.png" alt="Pratinjau model 3D (AR)"><br><sub><b>Pratinjau model 3D (AR)</b></sub></td><td width="50%" align="center"><img src="docs/SC%20AR%26VR/07_guest_tiket_qr.png" alt="E-tiket QR"><br><sub><b>E-tiket QR</b></sub></td></tr>
+<tr><td width="50%" align="center"><img src="docs/SC%20AR%26VR/15_loket_dashboard_verifikasi_qr.png" alt="Verifikasi QR di loket"><br><sub><b>Verifikasi QR di loket</b></sub></td><td width="50%" align="center"><img src="docs/SC%20AR%26VR/14_pengelola_analitik.png" alt="Analitik pemasaran"><br><sub><b>Analitik pemasaran</b></sub></td></tr>
+</table>
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+Tangkapan layar lain ada di folder [`docs/SC AR&VR`](docs/SC%20AR%26VR). Diagram formal (Use Case, Flowchart, DFD, ERD) ada di [`docs/Diagram AR&VR`](docs/Diagram%20AR%26VR).
 
-## Agentic Development
+## 🧭 Gambaran Arsitektur
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
-
-```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+```mermaid
+flowchart LR
+    P["Pengunjung"] --> PORTAL["Portal destinasi"]
+    PORTAL --> VR["Tur VR 360°"]
+    PORTAL --> AR["Model 3D AR"]
+    PORTAL --> BK["Booking"] --> PAY["Konfirmasi bayar"] --> QR["E-tiket QR"]
+    QR --> LKT["Scan di loket"]
+    PORTAL --> BOT["Chatbot"] --> GEM["Google Gemini"]
+    ADM["Pengelola & admin"] --> DASH["Dashboard: destinasi, hotspot, analitik"]
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+Penjelasan lengkap setiap alur, beserta diagram status dan ERD, ada di [**docs/ALUR-SISTEM.md**](docs/ALUR-SISTEM.md).
 
-## Contributing
+## 🛠️ Teknologi
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+| Komponen | Teknologi |
+|---|---|
+| Backend | Laravel 13, PHP 8.3+ |
+| Tampilan | Blade, Tailwind CSS 4 |
+| VR / 3D | A-Frame 1.6, Three.js |
+| Peta | Leaflet |
+| QR | qrcode.js (membuat), html5-qrcode (memindai) |
+| AI | Google Gemini API |
+| Database | MySQL/MariaDB atau SQLite |
 
-## Code of Conduct
+## 🚀 Menjalankan Secara Lokal
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+**Prasyarat:** PHP 8.3+, Composer 2, Node.js 20 atau lebih baru, dan MySQL/MariaDB (misalnya lewat XAMPP). SQLite juga bisa dipakai untuk mencoba.
 
-## Security Vulnerabilities
+```bash
+git clone https://github.com/yeriksinggalen/ar-vr.git
+cd ar-vr
+composer install
+npm install
+cp .env.example .env          # sesuaikan koneksi database
+php artisan key:generate
+php artisan migrate --seed    # membuat tabel dan data contoh
+php artisan storage:link
+npm run build
+php artisan serve             # buka http://127.0.0.1:8000
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+Isi `GEMINI_API_KEY` di `.env` jika ingin chatbot memakai Gemini. Tanpa key pun chatbot tetap menjawab dengan data lokal.
 
-## License
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+**Akun demo** (dibuat oleh seeder, hanya untuk komputer lokal):
+
+| Peran | Login | Kata sandi |
+|---|---|---|
+| Super admin | `admin@nusantaraxr.id` | `1234567890` |
+| Pengelola destinasi | `pengelola@nusantaraxr.id` | `1234567890` |
+| Petugas loket | `loket@nusantaraxr.id` | `1234567890` |
+| Wisatawan | `wisatawan@nusantaraxr.id` | `1234567890` |
+
+## 📁 Struktur Proyek
+
+```
+app/
+├── Http/Controllers/   # logika halaman
+├── Models/             # model Eloquent (tabel database)
+routes/web.php           # daftar URL
+database/
+├── migrations/         # struktur tabel
+└── seeders/            # data contoh
+resources/views/        # tampilan Blade
+docs/
+├── ALUR-SISTEM.md      # panduan alur sistem untuk pemula
+├── Diagram AR&VR/      # Use Case, DFD, ERD (PNG/PDF/draw.io)
+├── SC AR&VR/           # tangkapan layar per peran
+└── banner.svg
+```
+
+## 📚 Sitasi
+
+Repositori ini dipakai sebagai studi kasus dalam buku **Sistem Informasi Manajemen (BUKU SIM)**. Jika Anda merujuknya, gunakan format berikut:
+
+```text
+Yerik Afrianto Singgalen. (2026). NusantaraXR: Portal Promosi Destinasi Wisata Berbasis AR dan VR [Perangkat lunak]. GitHub. https://github.com/yeriksinggalen/ar-vr
+```
+
+## 👤 Pengembang
+
+**Yerik Afrianto Singgalen**. Karya inovasi sistem informasi pariwisata.
+
+Lihat juga karya lain dalam seri ini: [GeoTour](https://github.com/yeriksinggalen/geotour) · [TourCom](https://github.com/yeriksinggalen/tourcom) · [TourDev](https://github.com/yeriksinggalen/tourdev) · [TourLink](https://github.com/yeriksinggalen/tourlink) · [Tourism360](https://github.com/yeriksinggalen/tourism360) · [UrbanCap](https://github.com/yeriksinggalen/urbancap)
+
+---
+
+<p align="center"><sub>Dibuat dengan Laravel · Dokumentasi alur sistem ada di <a href="docs/ALUR-SISTEM.md">docs/ALUR-SISTEM.md</a></sub></p>
