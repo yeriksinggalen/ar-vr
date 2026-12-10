@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-11-27T17:15:00Z" agent="Antigravity" version="24.0.0" type="device">
+  <!-- PAGE 1: USE CASE DIAGRAM -->
+  <diagram name="1. Use Case Diagram" id="usecase-arvr">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="sys_box" value="Sistem NusantaraXR — Portal PraWisata AR &amp; VR" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;fontStyle=1;fontSize=14;fillColor=#f8fafc;strokeColor=#475569;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="250" y="30" width="680" height="820" as="geometry"/>
+        </mxCell>
+        <!-- Actors Left -->
+        <mxCell id="a_guest" value="Pengunjung&#xa;(Guest)" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#fef3c7;strokeColor=#d97706;" vertex="1" parent="1">
+          <mxGeometry x="70" y="130" width="40" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_visitor" value="Wisatawan&#xa;(Login)" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#dbeafe;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="70" y="420" width="40" height="75" as="geometry"/>
+        </mxCell>
+        <!-- Actors Right -->
+        <mxCell id="a_manager" value="Pengelola&#xa;Destinasi" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#d1fae5;strokeColor=#059669;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="150" width="40" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_officer" value="Petugas&#xa;Loket" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#e0e7ff;strokeColor=#4f46e5;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="410" width="40" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_admin" value="Super Admin" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#fee2e2;strokeColor=#dc2626;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="650" width="40" height="75" as="geometry"/>
+        </mxCell>
+        <!-- Use Cases -->
+        <mxCell id="uc1" value="Jelajah &amp; Filter Destinasi&#xa;(ID / EN)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#f59e0b;" vertex="1" parent="1">
+          <mxGeometry x="310" y="75" width="210" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc2" value="Tur VR 360° &amp; Hotspot" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#f59e0b;" vertex="1" parent="1">
+          <mxGeometry x="310" y="150" width="210" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc3" value="Preview AR 3D (.glb) &amp;&#xa;Brosur AR" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#f59e0b;" vertex="1" parent="1">
+          <mxGeometry x="310" y="225" width="210" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc4" value="Tanya Chatbot PraWisata AI&#xa;(Gemini + Rute Maps)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#f59e0b;" vertex="1" parent="1">
+          <mxGeometry x="310" y="300" width="210" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc5" value="Booking Tiket &amp; Pembayaran" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#3b82f6;" vertex="1" parent="1">
+          <mxGeometry x="310" y="385" width="210" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc6" value="Lihat E-Tiket QR &amp;&#xa;Riwayat Tiket Saya" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#3b82f6;" vertex="1" parent="1">
+          <mxGeometry x="310" y="465" width="210" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc7" value="Kirim Ulasan Pengalaman&#xa;(VR / AR / Kunjungan)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#3b82f6;" vertex="1" parent="1">
+          <mxGeometry x="310" y="545" width="210" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc8" value="Kelola Destinasi &amp; Upload&#xa;Thumbnail / 360° / .glb" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#10b981;" vertex="1" parent="1">
+          <mxGeometry x="640" y="110" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc9" value="Kelola Hotspot VR 360°" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#10b981;" vertex="1" parent="1">
+          <mxGeometry x="640" y="200" width="220" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc10" value="Lihat Analitik Portal &amp;&#xa;Pertanyaan Chatbot" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#10b981;" vertex="1" parent="1">
+          <mxGeometry x="640" y="285" width="220" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc11" value="Verifikasi QR E-Tiket &amp;&#xa;Update Status Booking" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eef2ff;strokeColor=#6366f1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="410" width="220" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc12" value="Tambah / Hapus Destinasi" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fef2f2;strokeColor=#ef4444;" vertex="1" parent="1">
+          <mxGeometry x="640" y="610" width="220" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="uc13" value="Kelola User &amp; Hak Akses&#xa;(RBAC)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fef2f2;strokeColor=#ef4444;" vertex="1" parent="1">
+          <mxGeometry x="640" y="695" width="220" height="55" as="geometry"/>
+        </mxCell>
+        <!-- Associations -->
+        <mxCell id="l1" edge="1" parent="1" source="a_guest" target="uc1" style="endArrow=none;html=1;"/>
+        <mxCell id="l2" edge="1" parent="1" source="a_guest" target="uc2" style="endArrow=none;html=1;"/>
+        <mxCell id="l3" edge="1" parent="1" source="a_guest" target="uc3" style="endArrow=none;html=1;"/>
+        <mxCell id="l4" edge="1" parent="1" source="a_guest" target="uc4" style="endArrow=none;html=1;"/>
+        <mxCell id="l5" edge="1" parent="1" source="a_guest" target="uc5" style="endArrow=none;html=1;"/>
+        <mxCell id="l6" edge="1" parent="1" source="a_visitor" target="uc5" style="endArrow=none;html=1;"/>
+        <mxCell id="l7" edge="1" parent="1" source="a_visitor" target="uc6" style="endArrow=none;html=1;"/>
+        <mxCell id="l8" edge="1" parent="1" source="a_visitor" target="uc7" style="endArrow=none;html=1;"/>
+        <mxCell id="l9" edge="1" parent="1" source="a_manager" target="uc8" style="endArrow=none;html=1;"/>
+        <mxCell id="l10" edge="1" parent="1" source="a_manager" target="uc9" style="endArrow=none;html=1;"/>
+        <mxCell id="l11" edge="1" parent="1" source="a_manager" target="uc10" style="endArrow=none;html=1;"/>
+        <mxCell id="l12" edge="1" parent="1" source="a_officer" target="uc11" style="endArrow=none;html=1;"/>
+        <mxCell id="l13" edge="1" parent="1" source="a_admin" target="uc12" style="endArrow=none;html=1;"/>
+        <mxCell id="l14" edge="1" parent="1" source="a_admin" target="uc13" style="endArrow=none;html=1;"/>
+        <mxCell id="l15" edge="1" parent="1" source="a_admin" target="uc8" style="endArrow=none;dashed=1;html=1;"/>
+        <mxCell id="l16" edge="1" parent="1" source="a_admin" target="uc10" style="endArrow=none;dashed=1;html=1;"/>
+        <mxCell id="l17" edge="1" parent="1" source="a_admin" target="uc11" style="endArrow=none;dashed=1;html=1;"/>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <!-- PAGE 2: FLOWCHART -->
+  <diagram name="2. Flowchart Pengunjung" id="flowchart-arvr">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="950" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="f_start" value="Mulai" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="450" y="30" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="f_home" value="Buka Beranda NusantaraXR&#xa;(Filter Kategori / Cari Destinasi)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#d97706;" vertex="1" parent="1">
+          <mxGeometry x="390" y="110" width="240" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="f_detail" value="Buka Halaman Detail Destinasi&#xa;(Info, Harga Tiket, Peta, Ulasan)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#d97706;" vertex="1" parent="1">
+          <mxGeometry x="390" y="195" width="240" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="f_dec1" value="Pilih Fitur&#xa;Pra-Wisata?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#0284c7;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="435" y="285" width="150" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="f_vr" value="Tur VR 360°&#xa;(Panorama &amp; Hotspot)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;" vertex="1" parent="1">
+          <mxGeometry x="120" y="302" width="170" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="f_ar" value="WebAR 3D (.glb) /&#xa;Brosur AR" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ccfbf1;strokeColor=#0d9488;" vertex="1" parent="1">
+          <mxGeometry x="120" y="385" width="170" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="f_chat" value="Tanya Asisten AI&#xa;(Rute, Tiket, FAQ)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;" vertex="1" parent="1">
+          <mxGeometry x="720" y="302" width="170" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="f_dec2" value="Ingin Pesan&#xa;Tiket?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#0284c7;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="435" y="420" width="150" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="f_book" value="Isi Form Booking Tiket&#xa;(Tanggal, Jumlah, Data Pengunjung)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="390" y="545" width="240" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="f_pay" value="Halaman Pembayaran &amp;&#xa;Konfirmasi" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="390" y="630" width="240" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="f_qr" value="Terbit E-Tiket QR&#xa;(Verifikasi Petugas Loket)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d1fae5;strokeColor=#059669;" vertex="1" parent="1">
+          <mxGeometry x="390" y="715" width="240" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="f_end" value="Selesai" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="450" y="805" width="120" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="fe1" edge="1" parent="1" source="f_start" target="f_home" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="fe2" edge="1" parent="1" source="f_home" target="f_detail" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="fe3" edge="1" parent="1" source="f_detail" target="f_dec1" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="fe4" value="VR 360°" edge="1" parent="1" source="f_dec1" target="f_vr" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="fe5" value="AR 3D" edge="1" parent="1" source="f_dec1" target="f_ar" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="fe6" value="Chatbot" edge="1" parent="1" source="f_dec1" target="f_chat" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="fe7" edge="1" parent="1" source="f_dec1" target="f_dec2" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="fe8" value="Ya" edge="1" parent="1" source="f_dec2" target="f_book" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="fe9" value="Tidak" edge="1" parent="1" source="f_dec2" target="f_end" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;entryX=1;entryY=0.5;"/>
+        <mxCell id="fe10" edge="1" parent="1" source="f_book" target="f_pay" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="fe11" edge="1" parent="1" source="f_pay" target="f_qr" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="fe12" edge="1" parent="1" source="f_qr" target="f_end" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <!-- PAGE 3: DFD LEVEL 0 -->
+  <diagram name="3. DFD Level 0" id="dfd0-arvr">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="d0_proc" value="0&#xa;Sistem Portal PraWisata&#xa;AR &amp; VR NusantaraXR" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#d97706;strokeWidth=2;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="430" y="270" width="220" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="d0_vis" value="Pengunjung &amp; Wisatawan" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="140" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d0_mgr" value="Pengelola Destinasi" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d1fae5;strokeColor=#059669;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="315" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d0_lok" value="Petugas Loket" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e0e7ff;strokeColor=#4f46e5;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="480" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d0_adm" value="Super Admin" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="850" y="140" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d0_gem" value="Gemini AI API" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="850" y="315" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d0_map" value="Google Maps / Eksternal" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#64748b;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="850" y="480" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d0e1" value="Request Tur VR/AR, Booking, Chat" edge="1" parent="1" source="d0_vis" target="d0_proc" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="d0e2" value="Konten Destinasi, 360°, .glb, Hotspot" edge="1" parent="1" source="d0_mgr" target="d0_proc" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="d0e3" value="Scan / Verifikasi QR E-Tiket" edge="1" parent="1" source="d0_lok" target="d0_proc" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="d0e4" value="Kelola User, RBAC, Analitik" edge="1" parent="1" source="d0_adm" target="d0_proc" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="d0e5" value="Prompt &amp; Jawaban AI" edge="1" parent="1" source="d0_proc" target="d0_gem" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="d0e6" value="Koordinat &amp; Link Rute" edge="1" parent="1" source="d0_proc" target="d0_map" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <!-- PAGE 4: DFD LEVEL 1 -->
+  <diagram name="4. DFD Level 1" id="dfd1-arvr">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="d1_p1" value="1.0&#xa;Autentikasi &amp; RBAC" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;" vertex="1" parent="1">
+          <mxGeometry x="340" y="60" width="160" height="75" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1_p2" value="2.0&#xa;Portal &amp; Viewer VR 360° / AR 3D" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#d97706;" vertex="1" parent="1">
+          <mxGeometry x="340" y="190" width="180" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1_p3" value="3.0&#xa;Booking, Pembayaran &amp; E-Tiket QR" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="340" y="330" width="180" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1_p4" value="4.0&#xa;Chatbot PraWisata AI" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;" vertex="1" parent="1">
+          <mxGeometry x="340" y="470" width="180" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1_p5" value="5.0&#xa;Manajemen Konten &amp; Analitik" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d1fae5;strokeColor=#059669;" vertex="1" parent="1">
+          <mxGeometry x="340" y="610" width="180" height="80" as="geometry"/>
+        </mxCell>
+        <!-- Data Stores -->
+        <mxCell id="ds1" value="D1 | users" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#f8fafc;strokeColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="760" y="75" width="200" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="ds2" value="D2 | destinations &amp; hotspots" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#f8fafc;strokeColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="760" y="205" width="200" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="ds3" value="D3 | bookings" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#f8fafc;strokeColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="760" y="345" width="200" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="ds4" value="D4 | chatbot_logs &amp; reviews" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#f8fafc;strokeColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="760" y="485" width="200" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="ds5" value="D5 | Public Storage (360° / .glb / img)" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=#f8fafc;strokeColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="760" y="625" width="230" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="d1e1" edge="1" parent="1" source="d1_p1" target="ds1" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="d1e2" edge="1" parent="1" source="d1_p2" target="ds2" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="d1e3" edge="1" parent="1" source="d1_p3" target="ds3" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="d1e4" edge="1" parent="1" source="d1_p4" target="ds4" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="d1e5" edge="1" parent="1" source="d1_p5" target="ds5" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="d1e6" edge="1" parent="1" source="d1_p5" target="ds2" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="d1e7" edge="1" parent="1" source="d1_p5" target="ds4" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <!-- PAGE 5: ERD -->
+  <diagram name="5. ERD Database" id="erd-arvr">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="t_users" value="users&#xa;----------------&#xa;PK id&#xa;name&#xa;email&#xa;role (super_admin, destination_manager, ticket_officer, visitor)&#xa;password" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#fee2e2;strokeColor=#dc2626;" vertex="1" parent="1">
+          <mxGeometry x="60" y="60" width="260" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_dest" value="destinations&#xa;----------------&#xa;PK id&#xa;name, slug, category, province, city&#xa;latitude, longitude&#xa;ticket_domestic, ticket_foreign&#xa;panorama_image, ar_glb_file, thumbnail_image&#xa;view_count, vr_sessions_count, ar_sessions_count" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#fffbeb;strokeColor=#d97706;" vertex="1" parent="1">
+          <mxGeometry x="430" y="60" width="300" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_book" value="bookings&#xa;----------------&#xa;PK id&#xa;FK destination_id&#xa;booking_code&#xa;visitor_name, visitor_email, visitor_phone&#xa;visit_date, quantity, total_price&#xa;experience_source, status" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#dbeafe;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="80" y="340" width="270" height="170" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_rev" value="reviews&#xa;----------------&#xa;PK id&#xa;FK destination_id&#xa;reviewer_name&#xa;rating&#xa;experience_type&#xa;comment" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#d1fae5;strokeColor=#059669;" vertex="1" parent="1">
+          <mxGeometry x="445" y="350" width="240" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="t_chat" value="chatbot_logs&#xa;----------------&#xa;PK id&#xa;FK destination_id (nullable)&#xa;question&#xa;topic&#xa;mode (gemini / fallback)&#xa;language (id / en)" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;fillColor=#ede9fe;strokeColor=#7c3aed;" vertex="1" parent="1">
+          <mxGeometry x="780" y="350" width="250" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="er1" value="1 : N" edge="1" parent="1" source="t_dest" target="t_book" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="er2" value="1 : N" edge="1" parent="1" source="t_dest" target="t_rev" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+        <mxCell id="er3" value="1 : N" edge="1" parent="1" source="t_dest" target="t_chat" style="edgeStyle=orthogonalEdgeStyle;html=1;"/>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
